@@ -2,7 +2,7 @@
 # Installe (ou réinstalle) Carbox et lui donne tous ses droits. Dans LADB :
 #   curl -sL https://raw.githubusercontent.com/adrienccs/carbox-releases/main/install.sh | sh
 PKG=fr.adrien.carbox
-URL=https://github.com/adrienccs/carbox-releases/releases/latest/download/carbox.apk
+URL=https://raw.githubusercontent.com/adrienccs/carbox-releases/apk/carbox.apk
 TMP=/data/local/tmp/carbox.apk
 
 echo "Téléchargement de Carbox…"

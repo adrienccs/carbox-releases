@@ -1,6 +1,6 @@
 # Carbox — versions publiées
 
-Ce dépôt ne contient **que** l'APK compilé de Carbox (onglet Releases) et les scripts d'installation.
+Ce dépôt ne contient **que** l'APK compilé de Carbox (branche `apk`) et les scripts d'installation.
 Le code source est privé.
 
 Installer / réinstaller (dans LADB) :
