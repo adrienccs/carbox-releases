@@ -12,6 +12,10 @@ settings put secure enabled_accessibility_services $PKG/$PKG.CarboxA11y
 settings put secure accessibility_enabled 1
 echo "OK  mode accessibilité"
 
+cmd overlay enable-exclusive --category com.android.internal.display.cutout.emulation.tall >/dev/null 2>&1 \
+  || cmd overlay enable com.android.internal.display.cutout.emulation.tall >/dev/null 2>&1
+cmd overlay list 2>/dev/null | grep -q "\[x\] com.android.internal.display.cutout.emulation.tall" && echo "OK  encoche haute (barre dans la bande du haut)" || echo "!!  encoche : à activer dans Options développeur > Encoche > Encoche haute"
+
 sleep 2
 echo
 echo "Vérification : $(settings get secure enabled_accessibility_services)"
